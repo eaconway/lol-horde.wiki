@@ -17,7 +17,10 @@ Overall, I wanted a project that would really challenge my abilities in a new wa
 - User can complete a level and choose to move onto another level (or stay)
 - Enemies can shoot and can target the user
 
-* Architecture and Technologies
+# Wireframe
+
+
+# Architecture and Technologies
 
 In order to get the project up and running, I'll be implementing the following technologies:
 - Vanilla JS for overall structure and logic
@@ -31,8 +34,19 @@ There will be a few primary files:
 - Player: this file will manage how a player moves and interacts with the game
 - Enemies: this file will manage how enemies interact with the game and player
 
+# Implementation Timeline
+Day 1 (Tues): 
 
-Implementation Timeline
+Day 2 (Wed):
+
+Day 3 (Thurs): 
+
+Day 4 (Fri): 
+
+Day 5 (Sat): 
+
+Day 6 (Sun): 
+
     * Most important category
     * Daily breakdown
     * Aim to be done by Friday
